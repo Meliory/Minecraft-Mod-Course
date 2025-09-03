@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "minecraft-mod-course",
+	"version": "${version}",
+	"name": "Minecraft Mod Course",
+	"description": "Tutorial Mod for testing for the first time Fabric mod.",
+	"authors": [
+		"Meliory"
+	],
+	"contact": {
+		"homepage": "https://meliory.net/",
+		"sources": "https://github.com/Meliory/Minecraft-Mod-Course"
+	},
+	"license": "MIT",
+	"icon": "assets/minecraft-mod-course/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"es.albertsanchez.modcourse.MinecraftModCourse"
+		],
+		"fabric-datagen": [
+			"es.albertsanchez.modcourse.MinecraftModCourseDataGenerator"
+		],
+		"client": [
+			"es.albertsanchez.modcourse.MinecraftModCourseClient"
+		]
+	},
+	"mixins": [
+		"minecraft-mod-course.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
