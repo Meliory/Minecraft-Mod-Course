@@ -1,6 +1,6 @@
 {
 	"required": true,
-	"package": "es.albertsanchez.modcourse.mixin",
+	"package": "es.albertsanchez.testmod.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
 		"ExampleMixin"

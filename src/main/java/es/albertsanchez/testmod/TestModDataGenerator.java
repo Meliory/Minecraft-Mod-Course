@@ -1,9 +1,9 @@
-package es.albertsanchez.modcourse;
+package es.albertsanchez.testmod;
 
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
 
-public class MinecraftModCourseDataGenerator implements DataGeneratorEntrypoint {
+public class TestModDataGenerator implements DataGeneratorEntrypoint {
 	@Override
 	public void onInitializeDataGenerator(FabricDataGenerator fabricDataGenerator) {
 

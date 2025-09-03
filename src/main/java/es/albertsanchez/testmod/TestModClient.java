@@ -1,8 +1,9 @@
-package es.albertsanchez.modcourse;
+package es.albertsanchez.testmod;
 
 import net.fabricmc.api.ClientModInitializer;
 
-public class MinecraftModCourseClient implements ClientModInitializer {
+public class TestModClient implements ClientModInitializer {
+
     @Override
     public void onInitializeClient() {
 
