@@ -1,0 +1,3 @@
+// 1.21.8	-999999999-01-01T00:00:00	Test Mod/Tags for minecraft:block
+56f9ab956b6574b064e32ebe0db08139c12aba3d data/minecraft/tags/block/mineable/pickaxe.json
+190cfa9acf96f047c6b4ea5dc294b3ef6340f662 data/minecraft/tags/block/needs_iron_tool.json

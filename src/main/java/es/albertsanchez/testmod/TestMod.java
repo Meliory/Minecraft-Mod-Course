@@ -1,6 +1,8 @@
 package es.albertsanchez.testmod;
 
+import es.albertsanchez.testmod.block.ModBlocks;
 import es.albertsanchez.testmod.item.ModItems;
+import es.albertsanchez.testmod.item.ModItemsGroups;
 import net.fabricmc.api.ModInitializer;
 
 import org.slf4j.Logger;
@@ -12,6 +14,9 @@ public class TestMod implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+        ModItemsGroups.registerItemGroups();
+
 		ModItems.registerModItems();
+        ModBlocks.registerModBlocks();
 	}
 }
