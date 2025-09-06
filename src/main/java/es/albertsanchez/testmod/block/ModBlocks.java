@@ -1,6 +1,7 @@
 package es.albertsanchez.testmod.block;
 
 import es.albertsanchez.testmod.TestMod;
+import es.albertsanchez.testmod.block.custom.MagicBlock;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
@@ -36,7 +37,8 @@ public class ModBlocks {
             properties -> new ExperienceDroppingBlock(UniformIntProvider.create(3, 6),
                     properties.strength(4f).requiresTool().sounds(BlockSoundGroup.DEEPSLATE)));
 
-
+    public static final Block MAGIC_BLOCK = registerBlock("magic_block",
+            properties -> new MagicBlock(properties.strength(1f).requiresTool()));
 
     private static Block registerBlock(String name, Function<AbstractBlock.Settings, Block> function) {
         Block toRegister = function.apply(AbstractBlock.Settings.create().registryKey(RegistryKey.of(RegistryKeys.BLOCK, Identifier.of(TestMod.MOD_ID, name))));

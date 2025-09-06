@@ -32,7 +32,7 @@ public class ModLootTableProvider extends FabricBlockLootTableProvider {
 
         addDrop(ModBlocks.PINK_GARNET_BLOCK);
         addDrop(ModBlocks.RAW_PINK_GARNET_BLOCK);
-        //addDrop(Modblocks.MAGIC_BLOCK);
+        addDrop(ModBlocks.MAGIC_BLOCK);
 
         // Ores with custom drops
         // 1. Normal ore drop

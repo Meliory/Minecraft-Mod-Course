@@ -1,4 +1,5 @@
 // 1.21.8	-999999999-01-01T00:00:00	Test Mod/Block Loot Tables
+ff7590126ede9ddfc81ec8871a83730bf815a1d8 data/testmod/loot_table/blocks/magic_block.json
 c461af33ca70128bddcd4c2fd9eba2a8bccfae44 data/testmod/loot_table/blocks/pink_garnet_block.json
 f8916f7fd760c25009d5399c6abe610ede1c882a data/testmod/loot_table/blocks/pink_garnet_deepslate_ore.json
 668fc3c08b71d2b115de1c6861393552b07fe3bd data/testmod/loot_table/blocks/pink_garnet_ore.json
